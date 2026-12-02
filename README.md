@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/VictorJoeG/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/VictorJoeG/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/VictorJoeG/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/VictorJoeG/DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/VictorJoeG/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/VictorJoeG/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/VictorJoeG/DSA/tree/master/0268-missing-number) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/VictorJoeG/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/VictorJoeG/DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/VictorJoeG/DSA/tree/master/0067-add-binary) |
+| [0202-happy-number](https://github.com/VictorJoeG/DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/VictorJoeG/DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/VictorJoeG/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/VictorJoeG/DSA/tree/master/0268-missing-number) |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/VictorJoeG/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/VictorJoeG/DSA/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/VictorJoeG/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/VictorJoeG/DSA/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/VictorJoeG/DSA/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/VictorJoeG/DSA/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/VictorJoeG/DSA/tree/master/0455-assign-cookies) |
@@ -294,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/VictorJoeG/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/VictorJoeG/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/VictorJoeG/DSA/tree/master/0202-happy-number) |
 ## Merge Sort
 |  |
 | ------- |
